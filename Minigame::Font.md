@@ -16,3 +16,4 @@ f.draw(x, y, text, align: :left, color:Color.rgb()
 f.text_width(text)
 
 f.to_image(text, color = Color.rgb())
+```
