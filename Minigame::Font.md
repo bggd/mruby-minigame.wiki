@@ -11,7 +11,7 @@ f.h
 
 # Instance Methods
 
-f.draw(x, y, text, align: :left, color:Color.rgb()
+f.draw(x, y, text, align: :left, color:Color.rgb())
 
 f.text_width(text)
 
