@@ -1,0 +1,18 @@
+```ruby
+# Class Methods
+
+Font.load(filepath)
+
+# Instance Attributes
+
+f = Font.load("/usr/share/fonts/truetype/fonts-japanese-gothic.ttf")
+
+f.h
+
+# Instance Methods
+
+f.draw(x, y, text, align: :left, color:Color.rgb()
+
+f.text_width(text)
+
+f.to_image(text, color = Color.rgb())
