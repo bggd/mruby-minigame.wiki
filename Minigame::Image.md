@@ -19,4 +19,10 @@ img = Image.load("hero.png")
 
 img.w
 img.h
+
+# Instance Methods
+
+img.draw(x, y, angle:0, color:Color.rgb(), scale:[1.0, 1.0], anchor:[0.0, 0.0], pivot:[0.5, 0.5], flip:[false, false])
+
+img.sub_image(x = 0, y = 0, width = img.w, height = img.h)
 ```
