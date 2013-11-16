@@ -8,12 +8,14 @@ Color.hsv(hue = 0.0, saturation = 1.0, value = 1.0)
 
 # Instance Attributes
 
-Color.r
-Color.g
-Color.b
-Color.a
+c = Color.rgb()
 
-Color.h
-Color.s
-Color.v
+c.r
+c.g
+c.b
+c.a
+
+c.h
+c.s
+c.v
 ```
