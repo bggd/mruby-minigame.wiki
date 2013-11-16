@@ -1,0 +1,27 @@
+```ruby
+# Module Functions
+
+Gameloop.run
+
+Gameloop.quit
+
+# Callbacks
+
+Gameloop.key_pressed do |key|
+end
+
+Gameloop.key_released do |key|
+end
+
+Gameloop.mouse_pressed do |x, y, button|
+end
+
+Gameloop.mouse_released do |x, y, button|
+end
+
+Gameloop.update do
+end
+
+Gameloop.draw do
+end
+```
