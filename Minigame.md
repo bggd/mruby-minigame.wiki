@@ -1,6 +1,6 @@
-### Module Functions
-
 ```ruby
+# Module Functions
+
 # get current time
 Minigame.get_time
 
