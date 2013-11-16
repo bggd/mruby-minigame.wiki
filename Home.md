@@ -28,7 +28,7 @@ download binary from https://www.allegro.cc/files or http://targonski.nazwa.pl/t
 
 ### Ubuntu:
 
-Edit your build_config.rb.
+Edit your build_config.rb
 
 ```ruby:build_config.rb
   conf.gem :github => 'bggd/mruby-minigame'
@@ -42,7 +42,7 @@ rake
 
 ### Windows:
 
-Edit your build_config.rb.
+Edit your build_config.rb
 
 ```ruby:build_config.rb
   conf.gem :github => 'bggd/mruby-minigame'
