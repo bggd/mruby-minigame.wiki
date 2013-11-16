@@ -1,14 +1,3 @@
-# Allegro 5 install
-
-## Ubuntu:
-
-```bash
-sudo apt-get install liballegro5.0 liballegro5-dev
-```
-
-## Windows:
-
-download binary from https://www.allegro.cc/files or http://targonski.nazwa.pl/thedmd/allegro
 
 # API
 
@@ -21,3 +10,15 @@ download binary from https://www.allegro.cc/files or http://targonski.nazwa.pl/t
 * [[Minigame::Gameloop]]
 * [[Minigame::Mouse]]
 * [[Minigame::Key]]
+
+# Allegro 5 install
+
+## Ubuntu:
+
+```bash
+sudo apt-get install liballegro5.0 liballegro5-dev
+```
+
+## Windows:
+
+download binary from https://www.allegro.cc/files or http://targonski.nazwa.pl/thedmd/allegro
