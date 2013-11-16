@@ -7,6 +7,11 @@ Display.clear(color = Color.rgb())
 
 Display.flip
 
+Display.screenshot
+
+# mode - :alpha, :additive, :subtractive
+Display.blend_mode(mode = :alpha)
+
 # Class Attributes
 
 Display.w
