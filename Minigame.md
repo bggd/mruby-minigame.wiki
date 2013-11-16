@@ -1,4 +1,4 @@
-### Class Methods
+### Module Functions
 
 ```ruby
 # get current time
