@@ -11,6 +11,7 @@ f.h
 
 # Instance Methods
 
+# align - :left, :center, :right
 f.draw(x, y, text, align: :left, color:Color.rgb())
 
 f.text_width(text)
