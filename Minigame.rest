@@ -1,0 +1,10 @@
+Minigame::get_time → fixnum
+ get current time
+
+Minigame::rest(seconds = 0.0) → nil
+ * seconds == fixnum
+ wait for given seconds.::
+
+  # wait for 1 seconds.
+  Minigame.rest 1.0
+ 
