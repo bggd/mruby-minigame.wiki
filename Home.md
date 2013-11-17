@@ -51,7 +51,7 @@ Edit your build_config.rb
   conf.linker.library_paths << 'allegro 5 lib folder'
   conf.linker.libraries << %w(allegro-5.0.10-monolith-md)
 ```
-We recommend a release build on a your game distributing.
+We recommend the release build on a your game distributing.
 
 example:
 
