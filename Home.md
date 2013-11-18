@@ -65,7 +65,7 @@ Build mruby.
 rake
 ```
 
-Make sure add allegro 5 dll to bin folder.
+Make sure the allegro 5 dll are added to bin folder.
 
 
 
