@@ -1,6 +1,10 @@
 ```ruby
 # Module Functions
 
+Key.pressed(key)
+
+Key.released(key)
+
 Key.down(key)
 
 # Key Constants
