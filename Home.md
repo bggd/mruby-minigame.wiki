@@ -9,6 +9,9 @@
 * [[Minigame::Gameloop]]
 * [[Minigame::Mouse]]
 * [[Minigame::Key]]
+* [[Minigame::Audio]]
+* [[Minigame::Music]]
+* [[Minigame::Sound]]
 
 # Getting Started
 
