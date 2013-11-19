@@ -1,7 +1,3 @@
-# TO DO
-
-* Add Joystick module
-
 # API
 
 * [[Minigame]]
@@ -16,6 +12,10 @@
 * [[Minigame::Audio]]
 * [[Minigame::Music]]
 * [[Minigame::Sound]]
+
+# TO DO
+
+* Add Joystick module
 
 # Getting Started
 
