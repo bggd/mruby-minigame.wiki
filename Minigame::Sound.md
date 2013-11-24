@@ -9,7 +9,8 @@ Sound.load(filepath)
 
 # Instance Attributes
 
-sfx = Sound.load("coin.wav")
+# reserve_size is a size of sound pool for mult play at the same time.
+sfx = Sound.load("coin.wav", reserve_size = 8)
 
 sfx.volume
 
