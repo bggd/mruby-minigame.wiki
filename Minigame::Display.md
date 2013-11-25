@@ -10,7 +10,7 @@ Display.flip
 Display.screenshot
 
 # mode - :alpha, :additive, :subtractive
-Display.blend_mode(mode = :alpha)
+Display.blend_mode(mode)
 
 # Module Attributes
 
