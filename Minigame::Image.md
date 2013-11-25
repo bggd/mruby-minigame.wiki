@@ -1,7 +1,7 @@
 ```ruby
 # Class Methods
 
-Image.new(width, height, color=Color.rgb)
+Image.new(width, height, color = Color.rgb)
 
 Image.load(filepath)
 
