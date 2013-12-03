@@ -58,13 +58,6 @@ Edit your build_config.rb
   conf.linker.library_paths << 'allegro 5 lib folder'
   conf.linker.libraries << %w(allegro-5.0.10-monolith-md)
 ```
-We recommend the release build if a your game distributing.
-
-example:
-
-```ruby
-  conf.cc.cflags = [ENV['CFLAGS'] || %w(/c /nologo /W3 /MD /O2 /DHAVE_STRING_H /DNO_GETTIMEOFDAY /D_CRT_SECURE_NO_WARNINGS)]
-```
 
 Build mruby.
 
