@@ -1,7 +1,7 @@
 ```ruby
 # Module Functions
 
-Gameloop.run(fps = 0)
+Gameloop.run(fps = 60)
 
 Gameloop.quit
 
