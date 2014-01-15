@@ -44,7 +44,7 @@ Edit your build_config.rb
 Build mruby.
 
 ```bash
-rake
+ruby ./minirake
 ```
 
 ### Windows:
@@ -62,7 +62,7 @@ Edit your build_config.rb
 Build mruby.
 
 ```ruby
-rake
+ruby ./minirake
 ```
 
 Make sure the allegro 5 dll are added in bin folder.
