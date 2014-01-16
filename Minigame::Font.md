@@ -12,9 +12,9 @@ f.h
 # Instance Methods
 
 # align - :left, :center, :right
-f.draw(x, y, text, align: :left, color:Color.rgb())
+f.draw(x, y, text, align: :left, color:Color.rgb(255, 255, 255))
 
 f.text_width(text)
 
-f.to_image(text, color = Color.rgb())
+f.to_image(text, color = Color.rgb(255, 255, 255))
 ```
