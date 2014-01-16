@@ -19,7 +19,7 @@ end
 Gameloop.mouse_released do |x, y, button|
 end
 
-Gameloop.update do
+Gameloop.update do |dt|
 end
 
 Gameloop.draw do
