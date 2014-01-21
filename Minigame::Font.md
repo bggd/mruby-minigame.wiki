@@ -5,7 +5,7 @@ Font.load(filepath)
 
 # Instance Attributes
 
-f = Font.load("/usr/share/fonts/truetype/fonts-japanese-gothic.ttf")
+f = Font.load("/usr/share/fonts/truetype/fonts-japanese-gothic.ttf", size)
 
 f.h
 
