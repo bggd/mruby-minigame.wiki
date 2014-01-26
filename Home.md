@@ -5,7 +5,6 @@
 * [[Minigame::Display]]
 * [[Minigame::Image]]
 * [[Minigame::Graphics]]
-* [[Minigame::Font]]
 * [[Minigame::Gameloop]]
 * [[Minigame::Mouse]]
 * [[Minigame::Key]]
@@ -17,9 +16,14 @@
 
 * Add Joystick module
 
+# mruby-minigame extentions
+
+- [mruby-minigame-font](https://github.com/bggd/mruby-minigame-font)
+- [mruby-minigame-bmfont](https://github.com/bggd/mruby-minigame-bmfont)
+
 # Getting Started
 
-## Allegro 5 install
+## Installing Allegro 5
 
 ### Ubuntu:
 
@@ -31,7 +35,7 @@ sudo apt-get install liballegro5.0 liballegro5-dev
 
 download binary from https://www.allegro.cc/files or http://targonski.nazwa.pl/thedmd/allegro
 
-## Build mruby-minigame
+## Building mruby-minigame
 
 ### Ubuntu:
 
@@ -62,7 +66,7 @@ Edit your build_config.rb
 Build mruby.
 
 ```ruby
-ruby ./minirake
+ruby minirake
 ```
 
 Make sure the allegro 5 dll are added in bin folder.
