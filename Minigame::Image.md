@@ -25,6 +25,7 @@ img.h
 # angle - 0..360
 img.draw(x, y, :angle => 0,
                :color => Color.rgb(255, 255, 255),
+               :region => [0, 0, img.w, img.h],
                :scale => [1.0, 1.0],
                :anchor => [0.0, 0.0],
                :pivot => [0.5, 0.5],
