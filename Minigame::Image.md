@@ -1,4 +1,10 @@
 ```ruby
+# Class Attributes
+
+# default false(not premultiplied alpha on loading)
+Image.multiply_alpha_on_load=
+Image.multiply_alpha_on_load?
+
 # Class Methods
 
 Image.new(width, height, color = Color.rgb(255, 255, 255))
@@ -21,6 +27,10 @@ img.w
 img.h
 
 # Instance Methods
+
+# set texture filtering :nearest or :linear (default :nearest)
+img.set_filter(min, mag)
+img.get_filter()
 
 # angle - 0..360
 img.draw(x, y, :angle => 0,
