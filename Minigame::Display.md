@@ -9,7 +9,14 @@ Display.flip
 
 Display.screenshot(filename)
 
-# mode - :alpha, :additive, :subtractive, :premultiplied, :replace (default blender is :replace)
+# mode - :alpha
+#        :screen
+#        :additive
+#        :subtractive
+#        :premultiplied
+#        :multiplicative
+#        :replace
+# default blender is :alpha
 Display.set_blender(mode)
 
 Display.get_blender
