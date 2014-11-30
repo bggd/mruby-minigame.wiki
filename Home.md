@@ -28,7 +28,7 @@
 ### Ubuntu:
 
 ```bash
-sudo apt-get install liballegro5.0 liballegro5-dev
+sudo apt-get install liballegro5-dev
 ```
 
 ### Windows:
@@ -56,11 +56,11 @@ ruby ./minirake
 Edit your build_config.rb
 
 ```ruby:build_config.rb
-  conf.gem :github => 'bggd/mruby-minigame'
-
-  conf.cc.include_paths << 'allegro 5 include folder'
-  conf.linker.library_paths << 'allegro 5 lib folder'
-  conf.linker.libraries << %w(allegro-5.0.10-monolith-md)
+  conf.gem :github => 'bggd/mruby-minigame' do |g|
+    g.cc.include_paths << 'path to allegro 5 include folder'
+    g.linker.library_paths << 'path to allegro 5 lib folder'
+    g.linker.libraries << 'allegro-5.0.10-monolith-md'
+  end
 ```
 
 Build mruby.
