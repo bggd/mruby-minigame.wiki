@@ -1,25 +1,21 @@
 # API
 
 * [[Minigame]]
-* [[Minigame::Color]]
-* [[Minigame::Display]]
-* [[Minigame::Image]]
-* [[Minigame::Graphics]]
-* [[Minigame::Gameloop]]
-* [[Minigame::Mouse]]
-* [[Minigame::Key]]
-* [[Minigame::Audio]]
-* [[Minigame::Music]]
-* [[Minigame::Sound]]
+  * [[Minigame::Color]]
+  * [[Minigame::Display]]
+  * [[Minigame::Image]]
+  * [[Minigame::Font]]
+  * [[Minigame::Graphics]]
+  * [[Minigame::Gameloop]]
+  * [[Minigame::Mouse]]
+  * [[Minigame::Key]]
+  * [[Minigame::Audio]]
+    * [[Minigame::Music]]
+    * [[Minigame::Sound]]
 
 # TO DO
 
 * Add Joystick module
-
-# mruby-minigame extentions
-
-- [mruby-minigame-font](https://github.com/bggd/mruby-minigame-font)
-- [mruby-minigame-bmfont](https://github.com/bggd/mruby-minigame-bmfont)
 
 # Getting Started
 
