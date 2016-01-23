@@ -3,7 +3,7 @@
 
 Display.create(width, height, title:"mruby-minigame", vsync:true, fullscreen:false, multisample:0)
 
-Display.clear(color = Color.rgb(255, 255, 255))
+Display.clear(color = Color.rgb(0, 0, 0))
 
 Display.flip
 
