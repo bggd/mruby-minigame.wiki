@@ -11,7 +11,7 @@
   * [[Minigame::Key]]
   * [[Minigame::Audio]]
     * [[Minigame::Music]]
-    * [[Minigame::Sound]]
+    * [[Minigame::SoundBuffer and Minigame::Sound]]
 
 # TO DO
 
