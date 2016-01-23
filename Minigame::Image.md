@@ -11,10 +11,6 @@ Image.new(width, height, color = Color.rgb(255, 255, 255))
 
 Image.load(filepath)
 
-Image.target(img) do
- # drawing stuff
-end
-
 Image.hold_drawing(bool)
 
 Image.hold_drawing?
@@ -30,7 +26,7 @@ img.h
 
 # set texture filtering :nearest or :linear (default :nearest)
 img.set_filter(min, mag)
-img.get_filter()
+img.get_filter() #=> [min, mag]
 
 # angle - 0..360
 img.draw(x, y, :angle => 0,
@@ -41,7 +37,7 @@ img.draw(x, y, :angle => 0,
                :pivot => [0.5, 0.5],
                :flip => [false, false])
 
-img.sub_image(x = 0, y = 0, width = img.w, height = img.h)
+img.subimage(x, y, width, height) #=> Image
 
 img.clear(color = Color.rgb(255, 255, 255))
 
