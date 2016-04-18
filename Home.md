@@ -17,55 +17,8 @@
 
 * Add Joystick module
 
-# Getting Started
+# How to Build
 
-## Installing Allegro 5
+Not documented currently.
 
-### Ubuntu:
-
-```bash
-sudo apt-get install liballegro5-dev
-```
-
-### Windows:
-
-download binary from https://www.allegro.cc/files or http://targonski.nazwa.pl/thedmd/allegro
-
-## Building mruby-minigame
-
-### Ubuntu:
-
-Edit your build_config.rb
-
-```ruby:build_config.rb
-  conf.gem :github => 'bggd/mruby-minigame'
-```
-
-Build mruby.
-
-```bash
-ruby ./minirake
-```
-
-### Windows:
-
-Edit your build_config.rb
-
-```ruby:build_config.rb
-  conf.gem :github => 'bggd/mruby-minigame' do |g|
-    g.cc.include_paths << 'path to allegro 5 include folder'
-    g.linker.library_paths << 'path to allegro 5 lib folder'
-    g.linker.libraries << 'allegro-5.0.10-monolith-md'
-  end
-```
-
-Build mruby.
-
-```ruby
-ruby minirake
-```
-
-Make sure the allegro 5 dll are added in bin folder.
-
-
-
+See ```minigame_build_config.rb``` in https://github.com/bggd/mruby-minigame-package .
