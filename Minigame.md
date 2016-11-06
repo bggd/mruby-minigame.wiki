@@ -1,7 +1,7 @@
 ```ruby
 # Module Functions
 
-Minigame.get_time
+Minigame.get_time #=> seconds
 
-Minigame.rest(seconds = 0.0)
+Minigame.rest(seconds)
 ```
